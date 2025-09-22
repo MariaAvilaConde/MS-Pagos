@@ -178,32 +178,6 @@ src/test/java/
     └── PaymentRepositoryTest.java
 ```
 
-## 🐳 Docker
-
-### Construcción de Imagen
-
-```bash
-# Construir imagen Docker
-docker build -t techtrend/ms-pagos:latest .
-
-# Ejecutar contenedor
-docker run -p 8080:8080 techtrend/ms-pagos:latest
-```
-
-### Docker Compose
-
-```yaml
-version: '3.8'
-services:
-  ms-pagos:
-    image: techtrend/ms-pagos:latest
-    ports:
-      - "8080:8080"
-    environment:
-      - SPRING_PROFILES_ACTIVE=prod
-      - SERVER_PORT=8080
-```
-
 ## 🔄 CI/CD
 
 ### GitHub Actions
