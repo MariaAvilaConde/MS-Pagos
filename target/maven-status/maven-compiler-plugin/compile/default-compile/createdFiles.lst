@@ -1,0 +1,7 @@
+com\techtrend\microservicio\Application.class
+com\techtrend\microservicio\repository\PaymentRepository.class
+com\techtrend\microservicio\service\PaymentService.class
+com\techtrend\microservicio\service\impl\PaymentServiceImpl.class
+com\techtrend\microservicio\controller\PaymentController.class
+com\techtrend\microservicio\model\Payment.class
+com\techtrend\microservicio\model\PaymentStatus.class

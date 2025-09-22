@@ -1,0 +1,3 @@
+com\techtrend\microservicio\service\impl\PaymentServiceImplTest.class
+com\techtrend\microservicio\repository\PaymentRepositoryTest.class
+com\techtrend\microservicio\controller\PaymentControllerTest.class
